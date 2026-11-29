@@ -24,6 +24,10 @@ module Pod
         end.to raise_error(ArgumentError)
       end
 
+      it 'does not accept concatenated versions' do
+        expect(Version.correct?('1.0.0+a1.0.0+b')).to be_nil
+      end
+
       it 'identifies release versions' do
         version = Version.new('1.0.0')
         expect(version).not_to be_prerelease
@@ -77,6 +81,11 @@ module Pod
 
       it 'reports version with more than 3 segments not separated by a dash as non semantic' do
         expect(Version.new('1.0.2.3')).not_to be_semantic
+        expect(Version.new('3.3.16.1')).not_to be_semantic
+      end
+
+      it 'reports an empty version as non semantic' do
+        expect(Version.new('')).not_to be_semantic
       end
 
       it 'reports version with a dash without the X.Y.Z format as non semantic' do
