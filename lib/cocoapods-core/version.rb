@@ -38,7 +38,7 @@ module Pod
     #
     METADATA_PATTERN = '(\+[0-9a-zA-Z\-\.]+)'
     VERSION_PATTERN = "[0-9]+(\\.[0-9a-zA-Z\\-]+)*#{METADATA_PATTERN}?"
-    ANCHORED_VERSION_PATTERN = /\A\s*(#{VERSION_PATTERN})*\s*\z/
+    ANCHORED_VERSION_PATTERN = /\A\s*(#{VERSION_PATTERN})?\s*\z/
 
     # @param  [String,Version] version
     #         A string representing a version, or another version.
@@ -84,7 +84,7 @@ module Pod
     # @!group Semantic Versioning
 
     SEMVER_PATTERN = "[0-9]+(\\.[0-9]+(\\.[0-9]+(-[0-9A-Za-z\\-\\.]+)?#{METADATA_PATTERN}?)?)?"
-    ANCHORED_SEMANTIC_VERSION_PATTERN = /\A\s*(#{SEMVER_PATTERN})*\s*\z/
+    ANCHORED_SEMANTIC_VERSION_PATTERN = /\A\s*#{SEMVER_PATTERN}\s*\z/
 
     # @return [Boolean] Whether the version conforms to the Semantic Versioning
     #         specification (2.0.0-rc.1).
