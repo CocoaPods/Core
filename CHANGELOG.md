@@ -23,6 +23,11 @@
   [Eric Amorde](https://github.com/amorde)
   [#787](https://github.com/CocoaPods/Core/pull/787)
 
+* Allow Active Support 8.0 (below 8.1), so apps can install 8.0.5.2, which
+  fixes GHSA-8474-xrp6-wh69.  
+  [ngosangns](https://github.com/ngosangns)
+  [#790](https://github.com/CocoaPods/Core/pull/790)
+
 
 ## 1.17.0 (2026-07-06)
 
