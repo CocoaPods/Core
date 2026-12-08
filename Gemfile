@@ -5,7 +5,7 @@ gemspec
 group :development do
   gem 'mocha', '~> 3.1.0'
   gem 'rake', '~> 12.0'
-  gem 'rexml', '~> 3.2.5'
+  gem 'rexml', '~> 3.4.2'
   gem 'rspec', '~> 3.13'
   gem 'vcr'
   gem 'webmock'
